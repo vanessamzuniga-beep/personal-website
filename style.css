@@ -1,0 +1,39 @@
+body {
+    font-family: Georgia, serif;
+    background-color: #d9b9e2;
+}
+
+header {
+    text-align: center;
+}
+
+h1 {
+    color: #480741;
+    background-color: #fce5fc;
+    border: 2px dashed #480741; 
+    border-radius: 8px;
+    padding: 5px;
+}
+
+#about-me {
+    text-align: center;
+    color: #480741;
+}
+
+.project-showcase {
+    height: max-content;
+    display: grid;
+    place-content: center; 
+}
+
+.project {
+    color: #480741;
+    text-align: center;
+}
+
+h3 {
+    border: 1px dashed #480741;
+    border-radius: 8px;
+    background-color: #fce5fc;
+    padding: 3px;
+}
